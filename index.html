@@ -127,18 +127,23 @@ const articles=[
 const grid=document.getElementById('articleGrid'),search=document.getElementById('searchInput');let category='All';
 function imageUrl(id){return `https://images.unsplash.com/${id}?auto=format&fit=crop&w=900&q=82`}
 function render(){const q=search.value.trim().toLowerCase();const list=articles.filter(a=>(category==='All'||a.cat===category)&&(`${a.title} ${a.cat} ${a.desc}`).toLowerCase().includes(q));grid.innerHTML=list.length?list.map((a,i)=>`<article class="card" tabindex="0" data-index="${articles.indexOf(a)}"><div class="card-img"><img loading="lazy" src="${imageUrl(a.img)}" alt="${a.title}"><span class="pill">${a.cat}</span></div><div class="meta">${a.date} &nbsp; · &nbsp; ${a.time}</div><h3>${a.title}</h3><p>${a.desc}</p><span class="read">Read story&nbsp; →</span></article>`).join(''):'<div class="empty">No stories found. Try another search or category.</div>'}
-function openArticle(a){
+grid.addEventListener('click',e=>{
+  const card=e.target.closest('.card');
+  if(!card)return;
+  const articleId=Number(card.dataset.index);
+  window.location.href=`article.html?id=${articleId}`;
+});
+  function openArticle(a){
   const articleId = articles.indexOf(a);
   window.location.href = `article.html?id=${articleId}`;
 }
 document.getElementById('filters').addEventListener('click',e=>{if(e.target.matches('.filter')){document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));e.target.classList.add('active');category=e.target.dataset.cat;render()}});
 search.addEventListener('input',render);document.getElementById('clearSearch').onclick=()=>{search.value='';render()};document.getElementById('searchFocus').onclick=()=>{document.getElementById('latest').scrollIntoView();search.focus()};
 document.getElementById('menuBtn').onclick=()=>document.getElementById('mainNav').classList.toggle('show');
-document.getElementById('closeModal').onclick=()=>document.getElementById('articleModal').classList.remove('open');document.getElementById('articleModal').addEventListener('click',e=>{if(e.target.id==='articleModal')e.target.classList.remove('open')});document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('articleModal').classList.remove('open')});
+
 function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',3200)}
 document.getElementById('newsletterForm').addEventListener('submit',e=>{e.preventDefault();toast('Thanks for your interest! Connect an email service to activate subscriptions.');e.target.reset()});
 document.querySelectorAll('.infoLink').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();toast(a.dataset.info+' page: add your own details before publishing.')}));render();
-
 </script>
   <script data-cfasync="false" src="https://bicea.org/14/ad1c02fdd3912f9b1895b8a149f8baea"></script>
 </body></html>
