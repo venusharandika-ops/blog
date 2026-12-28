@@ -19,6 +19,11 @@ h1{font-family:Georgia,serif;font-size:42px;line-height:1.2;margin:12px 0}
 .description{font-size:20px;color:#555;margin:28px 0}
 .content{font-size:17px;line-height:2;color:#333}
 .content p{margin-bottom:25px}
+.content h2{font-family:Georgia,serif;line-height:1.3;margin-top:32px}
+.sources{border-top:1px solid #ddd;margin-top:40px;padding-top:20px}
+.sources h3{font-family:Georgia,serif}
+.sources a{color:#9b7653;text-decoration:none}
+.sources a:hover{text-decoration:underline}
 .related{border-top:1px solid #ddd;margin-top:55px;padding-top:25px}
 footer{background:#191919;color:#bbb;text-align:center;padding:30px;font-size:13px;margin-top:60px}
 footer a{color:white;text-decoration:none;margin:0 10px}
@@ -44,7 +49,6 @@ h1{font-size:32px}
 
 <main class="article">
 <a class="back" href="index.html">← Back to Home</a>
-
 <div id="articleContent">
 <p>Loading article...</p>
 </div>
@@ -65,138 +69,281 @@ h1{font-size:32px}
 
 <script>
 const articles=[
+
 {
 cat:"Space & Science",
 title:"SpaceX Starship Makes History: A New Era of Reusable Rockets",
 date:"December 22, 2026",
 time:"6 min read",
 img:"photo-1517976487492-5750f3195933",
-desc:"SpaceX reaches a historic milestone as Starship Flight 16 completes the first full recovery of an orbital launch system.",
+desc:"SpaceX reports a major milestone in reusable rocket development after recovering both stages of its Starship launch system.",
 body:`
 <h2>A Historic Milestone for SpaceX</h2>
-<p>SpaceX reached an important milestone in space exploration with Starship Flight 16. The mission demonstrated the recovery of both stages of an orbital launch system, marking a major step forward in the development of reusable rockets.</p>
+<p>SpaceX's Starship Flight 16 marked an important moment in the development of reusable launch systems. According to the company, the mission achieved the recovery of both the Super Heavy booster and the Starship upper stage.</p>
 
 <h2>What Happened During Flight 16?</h2>
-<p>The mission launched from Starbase, Texas, on December 21, 2026. The Super Heavy booster returned to the launch site and was caught by the launch tower. Starship continued into orbit and deployed 24 Starlink V3 satellites.</p>
-<p>On December 22, the Starship upper stage also returned to Starbase and was caught by the launch tower. This completed the first full recovery of both stages during one orbital mission.</p>
+<p>The mission launched from Starbase, Texas, on December 21, 2026. The Super Heavy booster returned to the launch site and was caught by the launch tower.</p>
+<p>Starship continued into space and deployed 24 Starlink V3 satellites. After spending approximately 22 hours in space, the upper stage returned to Starbase on December 22 and was caught by the launch tower.</p>
 
 <h2>Why Reusable Rockets Matter</h2>
-<p>Traditional rocket systems often require major components to be replaced after a launch. Reusable rocket technology aims to change this approach by allowing vehicles to return and potentially fly again.</p>
-<p>If the technology becomes reliable and practical for frequent operations, it could help reduce launch costs and make access to space more flexible.</p>
+<p>Traditional rocket systems often require major components to be replaced after a launch. Reusable rocket technology aims to make it possible to recover, inspect and potentially fly major components again.</p>
+<p>If the technology becomes reliable for frequent operations, it could help make access to space more flexible and potentially reduce launch costs.</p>
 
 <h2>What Comes Next?</h2>
-<p>Although Flight 16 represents significant progress, recovering a rocket is only one part of making it fully reusable. SpaceX still needs to inspect, maintain and demonstrate that the vehicles can safely complete repeated flights.</p>
+<p>Recovering a rocket is only one part of making it fully reusable. The vehicles still need inspection, maintenance and further testing before frequent reuse can be demonstrated.</p>
 
 <h2>Conclusion</h2>
-<p>Starship Flight 16 marks an important moment in the development of reusable launch systems. The successful recovery of both stages demonstrates how far the technology has progressed, while future testing will show whether this achievement can lead to reliable, regular spaceflight.</p>
+<p>Starship Flight 16 represents a significant development in reusable launch technology. Future testing will show how reliably the system can be recovered, maintained and flown again.</p>
 `,
 sourceName:"SpaceX – Starship Flight 16",
-sourceUrl:"https://www.spacex.com/launches/starship-flight-16/",
-source2Name:"Reuters – Starship's First Full Recovery",
-source2Url:"https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
-
+sourceUrl:"https://www.spacex.com/launches/starship-flight-16/"
 },
+
 {
 cat:"Space & Science",
 title:"NASA's Artemis Journey: Humanity's Return to the Moon",
 date:"December 22, 2026",
 time:"6 min read",
 img:"photo-1446776811953-b23d57bd21aa",
-desc:"Explore NASA's 2026 lunar mission milestones and its plans for the next generation of Moon exploration.",
-body:"NASA's 2026 achievements marked an important chapter in human space exploration. The agency reported that Artemis II carried astronauts around the Moon aboard Orion and brought them safely back to Earth. The mission tested spacecraft systems, communications and life-support capabilities. NASA is now preparing for further Artemis missions, with a long-term goal of returning astronauts to the lunar surface. These efforts could also help develop technologies needed for future journeys to Mars.",
-sourceName:"NASA – Historic 2026",
-sourceUrl:"https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+desc:"NASA's Artemis II mission carried astronauts around the Moon, marking a major step in the agency's lunar exploration programme.",
+body:`
+<h2>A New Chapter in Lunar Exploration</h2>
+<p>NASA's Artemis programme is designed to support human exploration of the Moon and prepare for future missions deeper into space.</p>
+
+<h2>What Happened During Artemis II?</h2>
+<p>Artemis II launched on April 1, 2026, carrying four astronauts aboard the Orion spacecraft. The crew travelled around the Moon and returned safely to Earth on April 10, completing a mission lasting approximately nine days.</p>
+
+<h2>Why the Mission Matters</h2>
+<p>The mission tested important spacecraft systems and helped NASA gather experience for future crewed lunar missions. It also demonstrated international cooperation, with a Canadian astronaut joining the NASA crew.</p>
+
+<h2>What Comes Next?</h2>
+<p>NASA plans to build on the Artemis II experience as it works toward further lunar exploration. Future missions will depend on spacecraft development, safety testing and mission readiness.</p>
+
+<h2>Conclusion</h2>
+<p>Artemis II was an important step in the return of humans to lunar exploration. Its results will help guide the next stages of NASA's plans for the Moon and beyond.</p>
+`,
+sourceName:"NASA – Artemis II Mission",
+sourceUrl:"https://www.nasa.gov/mission/artemis-ii/"
 },
+
 {
 cat:"Technology",
 title:"Apple's AI Ambitions: How Siri Is Evolving",
 date:"December 14, 2026",
 time:"5 min read",
 img:"photo-1511709268805-4e4d6e3c8e4c",
-desc:"Apple continues expanding its AI features, bringing new possibilities to its software and connected devices.",
-body:"Artificial intelligence is becoming an increasingly important part of consumer technology. In December 2026, Apple announced an expansion of Siri AI capabilities through its 27.3 software updates. The development reflects a wider industry effort to make digital assistants more useful in everyday tasks. The bigger challenge for technology companies is ensuring that AI tools are helpful, reliable and respectful of user privacy.",
-sourceName:"Apple Newsroom",
-sourceUrl:"https://www.apple.com/newsroom/archive/?month=11&year=2026"
+desc:"Apple's 27.3 software updates introduce expanded Siri AI capabilities and new features across its devices.",
+body:`
+<h2>A New Direction for Siri</h2>
+<p>Artificial intelligence is becoming an increasingly important part of consumer technology. Apple announced expanded Siri AI capabilities as part of its 27.3 software updates in December 2026.</p>
+
+<h2>What Has Changed?</h2>
+<p>According to Apple, the updated Siri can help with more complex tasks across apps such as Calendar, Messages, Mail, Safari, Photos and Notes. The updates also introduce support for additional languages.</p>
+
+<h2>Privacy and AI</h2>
+<p>Apple says its approach uses on-device processing and Private Cloud Compute for certain requests. These technologies are intended to help protect personal information while providing AI-powered features.</p>
+
+<h2>What It Means for Users</h2>
+<p>More capable digital assistants could make everyday tasks easier. However, availability can vary depending on device compatibility, language and region.</p>
+
+<h2>Conclusion</h2>
+<p>Apple's latest updates show how the company is continuing to develop AI features across its ecosystem. The long-term impact will depend on how useful, reliable and widely available these features become.</p>
+`,
+sourceName:"Apple Newsroom – Siri AI and 27.3 Updates",
+sourceUrl:"https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
 },
+
 {
 cat:"Technology",
-title:"Google Gemini 4: The Next Chapter in Artificial Intelligence",
+title:"Google Gemini 4 Neon: A New Chapter in Artificial Intelligence",
 date:"December 3, 2026",
 time:"5 min read",
 img:"photo-1677442136019-21780ecad995",
-desc:"Google's latest AI announcements highlight the growing role of advanced models in everyday digital experiences.",
-body:"Google's December 2026 AI roundup introduced developments across its Gemini 4 model family, including Gemini 4 Neon, Carbon and Hydrogen. The company describes these models as designed for different combinations of speed, reasoning and complex tasks. The announcements show how quickly AI technology is developing. As these systems become more capable, questions about accuracy, transparency and responsible use remain important.",
-sourceName:"Google – AI Updates",
-sourceUrl:"https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+desc:"Google's Gemini 4 Neon announcement highlights the growing role of advanced AI in software, research and everyday digital work.",
+body:`
+<h2>Introducing Gemini 4 Neon</h2>
+<p>Artificial intelligence continues to develop rapidly, with technology companies introducing increasingly capable models. Google announced Gemini 4 Neon in November 2026.</p>
+
+<h2>What Is Gemini 4 Neon?</h2>
+<p>Google describes Gemini 4 Neon as a model designed to support complex software engineering, knowledge work and scientific workflows. The company highlights its ability to work through multi-step tasks and process different kinds of information.</p>
+
+<h2>Where Could It Be Used?</h2>
+<p>Advanced AI models can assist with tasks such as analysing documents, working with code and organising information. Their usefulness depends on the quality of their responses and how well people check the results.</p>
+
+<h2>Challenges for AI Development</h2>
+<p>As AI systems become more capable, questions about accuracy, privacy, safety and transparency remain important. AI-generated information should be checked, especially when it is used for important decisions.</p>
+
+<h2>Conclusion</h2>
+<p>Gemini 4 Neon is part of Google's continuing AI development. Its wider impact will depend on how effectively it performs in real-world applications.</p>
+`,
+sourceName:"Google – Introducing Gemini 4 Neon",
+sourceUrl:"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
 },
+
 {
 cat:"Business",
 title:"Tesla Cybercab: The Future of Driverless Mobility?",
 date:"December 23, 2026",
 time:"6 min read",
 img:"photo-1560958089-b8a1929beaaf",
-desc:"Tesla's Cybercab enters a new stage as the company explores a different approach to urban transportation.",
-body:"Tesla's Cybercab project is attracting attention as autonomous transportation develops. Reuters reported on December 23, 2026 that Tesla had delivered its first Cybercab to an external private customer. The two-seat vehicle is designed without a conventional steering wheel or pedals. However, the technology is also facing regulatory scrutiny in the United States. Its future will depend on safety, regulation and how well autonomous systems perform in real-world conditions.",
-sourceName:"Reuters – Tesla Cybercab",
+desc:"Tesla's first reported private Cybercab delivery brings fresh attention to the company's autonomous transportation ambitions.",
+body:`
+<h2>A New Step for Tesla</h2>
+<p>Tesla's Cybercab project is attracting attention as companies explore autonomous transportation. Reuters reported on December 23, 2026, that Tesla had delivered its first Cybercab to an external customer.</p>
+
+<h2>What Is the Cybercab?</h2>
+<p>The Cybercab is a two-seat electric vehicle designed without a conventional steering wheel or pedals. Tesla has presented it as part of its plans for autonomous ride-hailing services.</p>
+
+<h2>Safety and Regulation</h2>
+<p>Driverless vehicles face important questions about road safety, technical reliability and government regulation. Reuters reported that the Cybercab was facing scrutiny from US safety regulators.</p>
+
+<h2>What Could Happen Next?</h2>
+<p>The future of autonomous transportation will depend on how well these systems perform in real-world conditions and whether they meet the requirements of regulators and communities.</p>
+
+<h2>Conclusion</h2>
+<p>The Cybercab delivery is a notable development for Tesla. However, wider adoption of driverless vehicles will require continued testing, safety evidence and regulatory approval.</p>
+`,
+sourceName:"Reuters – Tesla Cybercab Delivery",
 sourceUrl:"https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
 },
+
 {
 cat:"World",
 title:"Climate Science in 2026: Ten Insights Shaping Our Future",
 date:"December 27, 2026",
 time:"7 min read",
 img:"photo-1470071459604-3b5ec3a7fe05",
-desc:"An international scientific report highlights major climate challenges involving oceans, glaciers and freshwater.",
-body:"Climate science continues to provide important information about the planet's changing environment. The 2026/2027 Ten New Insights in Climate Science report brings together work from more than 70 scientists across nearly 30 countries. Its findings highlight concerns including ocean heat, rising sea levels and freshwater loss. The report also explains that the scale of future impacts will depend partly on decisions made today. Understanding these findings helps communities and decision-makers prepare for environmental changes.",
-sourceName:"European Space Agency – Climate Science",
-sourceUrl:"https://climate.esa.int/en/news-events/2026-climate-science-headlines-outlined-in-new-report/"
+desc:"The 2026/2027 climate science report brings together research on ocean heat, sea-level rise and other environmental challenges.",
+body:`
+<h2>Understanding a Changing Climate</h2>
+<p>Climate science helps researchers and communities understand how the Earth's environment is changing. The 2026/2027 Ten New Insights in Climate Science report brings together findings from scientists around the world.</p>
+
+<h2>Why Ocean Heat Matters</h2>
+<p>One of the report's key findings concerns the continued increase in ocean heat content. Oceans absorb much of the excess heat trapped by greenhouse gases, influencing weather patterns and marine ecosystems.</p>
+
+<h2>Sea Levels and Freshwater</h2>
+<p>The report also highlights sea-level rise, ice loss and freshwater challenges. These changes can affect coastal communities, ecosystems and access to water.</p>
+
+<h2>The Importance of Research</h2>
+<p>Scientific research helps decision-makers understand risks and prepare for future environmental changes. Reducing greenhouse gas emissions and improving adaptation planning are important parts of responding to climate change.</p>
+
+<h2>Conclusion</h2>
+<p>The report highlights the importance of understanding climate science and using reliable research to guide decisions. The choices made today can influence environmental conditions for future generations.</p>
+`,
+sourceName:"10 New Insights in Climate Science 2026/2027",
+sourceUrl:"https://10insightsclimate.science/"
 },
+
 {
 cat:"Entertainment",
 title:"The Streaming Revolution: Who Is Winning the Battle for Viewers?",
 date:"December 16, 2026",
 time:"6 min read",
 img:"photo-1522869635100-9f4c5e86aa37",
-desc:"New media research reveals how streaming platforms and traditional broadcasters compete for audiences.",
-body:"The way people watch entertainment continues to change. Ofcom's 2026 research found that 26% of surveyed UK viewers chose Netflix first when looking for something to watch, compared with 25% choosing the BBC. The findings demonstrate the growing influence of streaming platforms while showing that traditional broadcasters remain important. These figures describe UK viewing habits and should not be treated as a global measurement.",
+desc:"Ofcom's 2026 research shows how streaming platforms and traditional broadcasters compete for UK viewers.",
+body:`
+<h2>How Viewing Habits Are Changing</h2>
+<p>The way people watch entertainment has changed significantly as streaming services have become part of everyday life. Viewers can now choose from films, series, documentaries and live content across a wide range of platforms.</p>
+
+<h2>Netflix and the BBC</h2>
+<p>Ofcom's 2026 Media Nations research found that 26% of surveyed UK viewers chose Netflix first when looking for something to watch, compared with 25% who chose the BBC. ITV was the first choice for 15%.</p>
+<p>These figures describe UK viewing habits and should not be treated as a global measurement.</p>
+
+<h2>Traditional Broadcasters Still Matter</h2>
+<p>The research also highlighted the continued strength of traditional broadcasters' on-demand services. This suggests that established media organisations still have an important role in the changing entertainment market.</p>
+
+<h2>What Comes Next?</h2>
+<p>Streaming platforms and broadcasters will continue competing through original programmes, live events, user experience and the range of content they offer.</p>
+
+<h2>Conclusion</h2>
+<p>The competition for viewers is changing the entertainment industry. Streaming services are growing in influence, while traditional broadcasters continue to attract audiences.</p>
+`,
 sourceName:"Ofcom – Media Nations 2026",
 sourceUrl:"https://www.ofcom.org.uk/media-use-and-attitudes/media-habits-adults/nations-media-habits-revealed-in-annual-ofcom-report"
 },
+
 {
 cat:"Business",
 title:"Inside Terafab: Why the World Needs More Advanced Chips",
 date:"December 10, 2026",
 time:"6 min read",
 img:"photo-1518770660439-4636190af475",
-desc:"SpaceX and Tesla's planned semiconductor project reflects the growing demand for computing power.",
-body:"Advanced computer chips are becoming increasingly important for artificial intelligence, robotics and connected technologies. SpaceX has described Terafab as a planned semiconductor manufacturing project involving logic, memory and advanced packaging. The company says the project is intended to support future computing needs across its technology ecosystem. Large-scale chip manufacturing projects face significant challenges, including cost, engineering complexity and supply-chain demands.",
-sourceName:"SpaceX – Company Updates",
+desc:"SpaceX and Tesla's Terafab project reflects the growing demand for advanced semiconductor technology and computing power.",
+body:`
+<h2>Why Advanced Chips Matter</h2>
+<p>Semiconductors are essential components in modern technology. They power computers, smartphones, vehicles, artificial intelligence systems and many other digital products.</p>
+
+<h2>What Is Terafab?</h2>
+<p>SpaceX announced in August 2026 that Terafab would be built in Grimes County, Texas. The project is described as an advanced semiconductor manufacturing facility connected to the growing computing needs of SpaceX and Tesla.</p>
+
+<h2>What Could the Facility Produce?</h2>
+<p>According to SpaceX, the planned facility is intended to bring advanced logic and memory manufacturing, packaging and testing together. The company says the chips would support technologies including robotics, autonomous vehicles and space-based data centres.</p>
+
+<h2>Challenges Ahead</h2>
+<p>Building a large semiconductor facility involves significant engineering, investment, infrastructure and supply-chain challenges. The project's progress will be important to watch as the plans develop.</p>
+
+<h2>Conclusion</h2>
+<p>Terafab reflects the increasing importance of computing power in modern industries. Its future impact will depend on whether the ambitious manufacturing plans can be delivered successfully.</p>
+`,
+sourceName:"SpaceX – Breaking Ground on Terafab in Texas",
 sourceUrl:"https://www.spacex.com/updates/starship-sn9-flight-test"
 },
+
 {
 cat:"World",
 title:"The Future of Streaming: New Rules for Digital Entertainment",
 date:"December 16, 2026",
 time:"5 min read",
 img:"photo-1485846234645-a62644f84728",
-desc:"New UK regulations aim to strengthen audience protections and improve accessibility on major streaming platforms.",
-body:"Streaming services have become a major part of modern entertainment. In December 2026, UK regulator Ofcom announced new standards for major streaming services, including rules covering harmful content, fairness, privacy and accessibility. The requirements are scheduled to take effect in December 2027. The changes are designed to provide more consistent protections for audiences, including people who need subtitles, audio description or signing.",
-sourceName:"Ofcom – Streaming Standards",
+desc:"New UK standards aim to strengthen audience protections and improve accessibility on major streaming services.",
+body:`
+<h2>Why Streaming Rules Are Changing</h2>
+<p>Streaming services have become a major part of modern entertainment. As their influence grows, regulators are considering how viewers can be protected and how services should meet certain standards.</p>
+
+<h2>What Has Ofcom Announced?</h2>
+<p>In December 2026, UK regulator Ofcom announced new standards for major streaming services. The rules cover areas including harmful content, fairness, privacy and accessibility.</p>
+
+<h2>When Will the Rules Begin?</h2>
+<p>Ofcom says the new rules will take effect from December 16, 2027. This gives affected services time to review their platforms and prepare for the requirements.</p>
+
+<h2>Why Accessibility Matters</h2>
+<p>Accessibility features such as subtitles, audio description and signing can help more people enjoy digital entertainment. The new standards include requirements intended to improve access for audiences.</p>
+
+<h2>Conclusion</h2>
+<p>The new standards represent an important development in UK streaming regulation. Their implementation will show how digital entertainment services adapt to changing expectations around audience protection and accessibility.</p>
+`,
+sourceName:"Ofcom – New Standards for Streaming Services",
 sourceUrl:"https://www.ofcom.org.uk/tv-radio-and-on-demand/public-service-broadcasting/ofcom-sets-new-standards-for-streaming-services"
 },
+
 {
 cat:"Technology",
 title:"Beyond Earth: How New Space Telescopes Could Change Astronomy",
 date:"December 22, 2026",
 time:"6 min read",
 img:"photo-1451187580459-43490279c0fa",
-desc:"NASA's 2026 achievements include the launch of a next-generation telescope designed to explore the universe.",
-body:"Space telescopes allow scientists to observe distant objects without many of the limitations faced by ground-based observatories. NASA's 2026 year-end report highlighted the launch of its next-generation Nancy Grace Roman Space Telescope and the release of its first images. The mission is designed to investigate major questions about the universe, including dark energy and the formation of galaxies. Its observations could provide astronomers with new ways to understand the cosmos.",
-sourceName:"NASA – Historic 2026",
-sourceUrl:"https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
-}
-];
+desc:"NASA's Nancy Grace Roman Space Telescope has released its first images, offering a preview of its astronomical capabilities.",
+body:`
+<h2>A New Window on the Universe</h2>
+<p>Space telescopes allow scientists to observe distant objects without many of the limitations faced by ground-based observatories. NASA's Nancy Grace Roman Space Telescope is designed to survey large areas of the sky in remarkable detail.</p>
 
+<h2>The First Images</h2>
+<p>NASA released the telescope's first images in December 2026. The seven new views demonstrate its ability to survey the universe and provide a preview of the science it may support.</p>
+
+<h2>What Will Roman Study?</h2>
+<p>The mission is designed to investigate major questions about the universe, including dark energy, dark matter and the formation of galaxies. It will also help scientists study planets beyond our solar system.</p>
+
+<h2>Why It Matters</h2>
+<p>By observing large areas of the sky, Roman is expected to help researchers build a broader picture of the universe. Its observations may also support the discovery and study of distant planetary systems.</p>
+
+<h2>Conclusion</h2>
+<p>The first images from the Nancy Grace Roman Space Telescope mark an exciting stage for astronomy. Its future observations could provide scientists with new ways to explore the universe.</p>
+`,
+sourceName:"NASA – First Images From the Roman Space Telescope",
+sourceUrl:"https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+}
+
+];
 
 const params=new URLSearchParams(window.location.search);
 const id=Number(params.get("id"));
@@ -205,24 +352,29 @@ const container=document.getElementById("articleContent");
 
 if(Number.isInteger(id)&&id>=0&&id<articles.length){
 document.title=a.title+" | TRENDORA";
+
 container.innerHTML=`
 <div class="category">${a.cat}</div>
 <h1>${a.title}</h1>
 <div class="meta">${a.date} · ${a.time}</div>
 
-<img class="hero" src="https://images.unsplash.com/${a.img}?auto=format&fit=crop&w=1200&q=85" alt="${a.title}">
+<img class="hero"
+src="https://images.unsplash.com/${a.img}?auto=format&fit=crop&w=1200&q=85"
+alt="${a.title}">
 
 <p class="description">${a.desc}</p>
 
 <div class="content">
-  ${a.body}
-  <div class="sources">
-    <h3>Sources</h3>
-    ${a.sourceUrl ? `<p><a href="${a.sourceUrl}" target="_blank" rel="noopener noreferrer">${a.sourceName}</a></p>` : ""}
-    ${a.source2Url ? `<p><a href="${a.source2Url}" target="_blank" rel="noopener noreferrer">${a.source2Name}</a></p>` : ""}
-  </div>
+${a.body}
+
+<div class="sources">
+<h3>Sources</h3>
+${a.sourceUrl ? `<p><a href="${a.sourceUrl}" target="_blank" rel="noopener noreferrer">${a.sourceName}</a></p>` : ""}
+${a.source2Url ? `<p><a href="${a.source2Url}" target="_blank" rel="noopener noreferrer">${a.source2Name}</a></p>` : ""}
+</div>
 </div>
 `;
+
 }else{
 container.innerHTML="<h1>Article not found</h1><p>Please return to the homepage and choose a story.</p>";
 }
@@ -230,3 +382,4 @@ container.innerHTML="<h1>Article not found</h1><p>Please return to the homepage 
 
 </body>
 </html>
+
