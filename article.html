@@ -188,13 +188,16 @@ document.title=a.title+" | TRENDORA";
 container.innerHTML=`
 <div class="category">${a.cat}</div>
 <h1>${a.title}</h1>
+<div class="meta">${a.date} · ${a.time}</div>
+
+<img class="hero" src="https://images.unsplash.com/${a.img}?auto=format&fit=crop&w=1200&q=85" alt="${a.title}">
+
+<p class="description">${a.desc}</p>
+
 <div class="content">
   <p>${a.body}</p>
   ${a.sourceUrl ? `<p class="source">Source: <a href="${a.sourceUrl}" target="_blank" rel="noopener noreferrer">${a.sourceName || "Read original source"}</a></p>` : ""}
 </div>
-<img class="hero" src="https://images.unsplash.com/${a.img}?auto=format&fit=crop&w=1200&q=85" alt="${a.title}">
-<p class="description">${a.desc}</p>
-<div class="content"><p>${a.body}</p><p>${a.body}</p></div>
 `;
 }else{
 container.innerHTML="<h1>Article not found</h1><p>Please return to the homepage and choose a story.</p>";
