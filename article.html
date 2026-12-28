@@ -215,8 +215,12 @@ container.innerHTML=`
 <p class="description">${a.desc}</p>
 
 <div class="content">
-  <p>${a.body}</p>
-  ${a.sourceUrl ? `<p class="source">Source: <a href="${a.sourceUrl}" target="_blank" rel="noopener noreferrer">${a.sourceName || "Read original source"}</a></p>` : ""}
+  ${a.body}
+  <div class="sources">
+    <h3>Sources</h3>
+    ${a.sourceUrl ? `<p><a href="${a.sourceUrl}" target="_blank" rel="noopener noreferrer">${a.sourceName}</a></p>` : ""}
+    ${a.source2Url ? `<p><a href="${a.source2Url}" target="_blank" rel="noopener noreferrer">${a.source2Name}</a></p>` : ""}
+  </div>
 </div>
 `;
 }else{
