@@ -130,9 +130,6 @@ function render(){const q=search.value.trim().toLowerCase();const list=articles.
 function openArticle(a){
   const articleId = articles.indexOf(a);
   window.location.href = `article.html?id=${articleId}`;
-}function openArticle(a){
-  const articleId = articles.indexOf(a);
-  window.location.href = `article.html?id=${articleId}`;
 }
 document.getElementById('filters').addEventListener('click',e=>{if(e.target.matches('.filter')){document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));e.target.classList.add('active');category=e.target.dataset.cat;render()}});
 search.addEventListener('input',render);document.getElementById('clearSearch').onclick=()=>{search.value='';render()};document.getElementById('searchFocus').onclick=()=>{document.getElementById('latest').scrollIntoView();search.focus()};
