@@ -127,8 +127,13 @@ const articles=[
 const grid=document.getElementById('articleGrid'),search=document.getElementById('searchInput');let category='All';
 function imageUrl(id){return `https://images.unsplash.com/${id}?auto=format&fit=crop&w=900&q=82`}
 function render(){const q=search.value.trim().toLowerCase();const list=articles.filter(a=>(category==='All'||a.cat===category)&&(`${a.title} ${a.cat} ${a.desc}`).toLowerCase().includes(q));grid.innerHTML=list.length?list.map((a,i)=>`<article class="card" tabindex="0" data-index="${articles.indexOf(a)}"><div class="card-img"><img loading="lazy" src="${imageUrl(a.img)}" alt="${a.title}"><span class="pill">${a.cat}</span></div><div class="meta">${a.date} &nbsp; · &nbsp; ${a.time}</div><h3>${a.title}</h3><p>${a.desc}</p><span class="read">Read story&nbsp; →</span></article>`).join(''):'<div class="empty">No stories found. Try another search or category.</div>'}
-function openArticle(a){document.getElementById('modalContent').innerHTML=`<img src="${imageUrl(a.img)}" alt="${a.title}"><div class="eyebrow" style="margin-top:22px">${a.cat}</div><div class="meta">${a.date} · ${a.time}</div><h2>${a.title}</h2><p>${a.desc}</p><p>${a.body}</p><p>${a.body}</p><div class="note">Demo article content — replace with your original published story.</div>`;document.getElementById('articleModal').classList.add('open')}
-grid.addEventListener('click',e=>{const card=e.target.closest('.card');if(card)openArticle(articles[+card.dataset.index])});grid.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('card')){e.preventDefault();openArticle(articles[+e.target.dataset.index])}});
+function openArticle(a){
+  const articleId = articles.indexOf(a);
+  window.location.href = `article.html?id=${articleId}`;
+}function openArticle(a){
+  const articleId = articles.indexOf(a);
+  window.location.href = `article.html?id=${articleId}`;
+}
 document.getElementById('filters').addEventListener('click',e=>{if(e.target.matches('.filter')){document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));e.target.classList.add('active');category=e.target.dataset.cat;render()}});
 search.addEventListener('input',render);document.getElementById('clearSearch').onclick=()=>{search.value='';render()};document.getElementById('searchFocus').onclick=()=>{document.getElementById('latest').scrollIntoView();search.focus()};
 document.getElementById('menuBtn').onclick=()=>document.getElementById('mainNav').classList.toggle('show');
