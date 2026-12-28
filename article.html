@@ -65,17 +65,120 @@ h1{font-size:32px}
 
 <script>
 const articles=[
-{cat:"Fashion",title:"The art of effortless everyday style",date:"December 18, 2026",time:"5 min read",img:"photo-1483985988355-763728e1935b",desc:"Personal style does not need to be complicated. Explore thoughtful outfit ideas, timeless details and simple ways to make your wardrobe feel like you.",body:"Great personal style often begins with knowing what feels comfortable and expressive. Build around versatile pieces, experiment with texture, and let small details bring an outfit together. The goal is not to follow every trend, but to choose the ideas that make sense for you."},
-{cat:"Beauty",title:"A softer approach to everyday beauty",date:"December 16, 2026",time:"4 min read",img:"photo-1522335789203-aabd1fc54bc9",desc:"A considered look at simple routines, useful essentials and the beauty of keeping things uncomplicated.",body:"An everyday beauty routine can be personal, practical and uncomplicated. Focus on products and habits that suit your preferences, take time to understand what works for you, and remember that trends are inspiration—not rules."},
-{cat:"Lifestyle",title:"Small rituals that make a day feel brighter",date:"December 14, 2026",time:"6 min read",img:"photo-1499209974431-9dddcece7f88",desc:"Discover little moments of calm and creativity that can bring more intention to an ordinary day.",body:"Meaningful routines do not have to be elaborate. A few quiet minutes with a book, a walk outdoors or time spent on a creative hobby can create a welcome pause. Try different rituals and keep the ones that make your day feel more considered."},
-{cat:"Travel",title:"The beauty of taking the scenic route",date:"December 12, 2026",time:"7 min read",img:"photo-1470770841072-f978cf4d019e",desc:"A celebration of slow travel, memorable landscapes and the discoveries that happen along the way.",body:"Travel can be about more than reaching a destination. Leaving space for a local café, a quiet viewpoint or an unexpected conversation can make a journey memorable. Research responsibly, respect local communities and give yourself time to explore."},
-{cat:"Technology",title:"How creative thinking meets new technology",date:"December 10, 2026",time:"5 min read",img:"photo-1519389950473-47ba0277781c",desc:"A beginner-friendly look at digital tools and the new possibilities they can open for creative work.",body:"Technology is most useful when it helps people turn ideas into something meaningful. Digital tools can support research, collaboration and experimentation, while human judgment remains essential for deciding what is useful, accurate and responsible."},
-{cat:"Culture",title:"Why stories bring people closer",date:"December 08, 2026",time:"4 min read",img:"photo-1516321318423-f06f85e504b3",desc:"From books to screens, explore how shared stories help us understand different perspectives.",body:"Stories help us imagine experiences beyond our own. They can preserve memories, introduce unfamiliar perspectives and create common ground. Making time for art, reading and thoughtful conversation keeps that exchange alive."},
-{cat:"Business",title:"Fresh ideas for a changing creative economy",date:"December 06, 2026",time:"6 min read",img:"photo-1497366754035-f200968a6e72",desc:"A look at adaptability, digital skills and the small experiments behind new creative ventures.",body:"Creative businesses often grow through curiosity and steady experimentation. Understanding an audience, learning useful digital skills and testing ideas on a manageable scale can help turn an early concept into a clearer direction."},
-{cat:"Lifestyle",title:"Create a home that feels like your own",date:"December 04, 2026",time:"5 min read",img:"photo-1616486338812-3dadae4b4ace",desc:"Thoughtful textures, personal objects and practical ideas for making a space feel welcoming.",body:"A welcoming home is shaped by the people who use it. Consider light, practical storage, comfortable textures and objects with personal meaning. Small, gradual changes can make a space feel more connected to everyday life."},
-{cat:"Travel",title:"A fresh perspective on coastal escapes",date:"December 02, 2026",time:"6 min read",img:"photo-1507525428034-b723cf961d3e",desc:"Coastal landscapes, local experiences and mindful ways to enjoy a seaside break.",body:"A coastal trip can be an invitation to slow down and notice the landscape. Support local businesses, follow local guidance around nature and wildlife, and leave beaches and public spaces as you found them."},
-{cat:"Fashion",title:"The details that give an outfit character",date:"November 29, 2026",time:"4 min read",img:"photo-1490481651871-ab68de25d43d",desc:"Accessories, layers and personal touches that make familiar pieces feel new again.",body:"Sometimes the smallest choices make the biggest difference to an outfit. Try layering, mixing textures or choosing one meaningful accessory. There is no single formula—personal expression is what makes the look distinctive."}
+
+const articles=[
+{
+cat:"Space & Science",
+title:"SpaceX Starship Makes History: A New Era of Reusable Rockets",
+date:"December 22, 2026",
+time:"6 min read",
+img:"photo-1517976487492-5750f3195933",
+desc:"SpaceX reaches a historic milestone as Starship Flight 16 completes the first full recovery of an orbital launch system.",
+body:"Space exploration reached a remarkable milestone in December 2026. According to SpaceX, Starship Flight 16 launched on December 21 and returned its upper stage on December 22. Both the Super Heavy booster and Starship were recovered at the launch site. The mission also deployed 24 Starlink V3 satellites into orbit. Reusable rockets could help reduce the cost and complexity of future space missions. However, making these vehicles reliable for frequent operations remains a major engineering challenge.",
+sourceName:"SpaceX – Starship Flight 16",
+sourceUrl:"https://www.spacex.com/launches/starship-flight-16/"
+},
+{
+cat:"Space & Science",
+title:"NASA's Artemis Journey: Humanity's Return to the Moon",
+date:"December 22, 2026",
+time:"6 min read",
+img:"photo-1446776811953-b23d57bd21aa",
+desc:"Explore NASA's 2026 lunar mission milestones and its plans for the next generation of Moon exploration.",
+body:"NASA's 2026 achievements marked an important chapter in human space exploration. The agency reported that Artemis II carried astronauts around the Moon aboard Orion and brought them safely back to Earth. The mission tested spacecraft systems, communications and life-support capabilities. NASA is now preparing for further Artemis missions, with a long-term goal of returning astronauts to the lunar surface. These efforts could also help develop technologies needed for future journeys to Mars.",
+sourceName:"NASA – Historic 2026",
+sourceUrl:"https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+},
+{
+cat:"Technology",
+title:"Apple's AI Ambitions: How Siri Is Evolving",
+date:"December 14, 2026",
+time:"5 min read",
+img:"photo-1511709268805-4e4d6e3c8e4c",
+desc:"Apple continues expanding its AI features, bringing new possibilities to its software and connected devices.",
+body:"Artificial intelligence is becoming an increasingly important part of consumer technology. In December 2026, Apple announced an expansion of Siri AI capabilities through its 27.3 software updates. The development reflects a wider industry effort to make digital assistants more useful in everyday tasks. The bigger challenge for technology companies is ensuring that AI tools are helpful, reliable and respectful of user privacy.",
+sourceName:"Apple Newsroom",
+sourceUrl:"https://www.apple.com/newsroom/archive/?month=11&year=2026"
+},
+{
+cat:"Technology",
+title:"Google Gemini 4: The Next Chapter in Artificial Intelligence",
+date:"December 3, 2026",
+time:"5 min read",
+img:"photo-1677442136019-21780ecad995",
+desc:"Google's latest AI announcements highlight the growing role of advanced models in everyday digital experiences.",
+body:"Google's December 2026 AI roundup introduced developments across its Gemini 4 model family, including Gemini 4 Neon, Carbon and Hydrogen. The company describes these models as designed for different combinations of speed, reasoning and complex tasks. The announcements show how quickly AI technology is developing. As these systems become more capable, questions about accuracy, transparency and responsible use remain important.",
+sourceName:"Google – AI Updates",
+sourceUrl:"https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+},
+{
+cat:"Business",
+title:"Tesla Cybercab: The Future of Driverless Mobility?",
+date:"December 23, 2026",
+time:"6 min read",
+img:"photo-1560958089-b8a1929beaaf",
+desc:"Tesla's Cybercab enters a new stage as the company explores a different approach to urban transportation.",
+body:"Tesla's Cybercab project is attracting attention as autonomous transportation develops. Reuters reported on December 23, 2026 that Tesla had delivered its first Cybercab to an external private customer. The two-seat vehicle is designed without a conventional steering wheel or pedals. However, the technology is also facing regulatory scrutiny in the United States. Its future will depend on safety, regulation and how well autonomous systems perform in real-world conditions.",
+sourceName:"Reuters – Tesla Cybercab",
+sourceUrl:"https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
+},
+{
+cat:"World",
+title:"Climate Science in 2026: Ten Insights Shaping Our Future",
+date:"December 27, 2026",
+time:"7 min read",
+img:"photo-1470071459604-3b5ec3a7fe05",
+desc:"An international scientific report highlights major climate challenges involving oceans, glaciers and freshwater.",
+body:"Climate science continues to provide important information about the planet's changing environment. The 2026/2027 Ten New Insights in Climate Science report brings together work from more than 70 scientists across nearly 30 countries. Its findings highlight concerns including ocean heat, rising sea levels and freshwater loss. The report also explains that the scale of future impacts will depend partly on decisions made today. Understanding these findings helps communities and decision-makers prepare for environmental changes.",
+sourceName:"European Space Agency – Climate Science",
+sourceUrl:"https://climate.esa.int/en/news-events/2026-climate-science-headlines-outlined-in-new-report/"
+},
+{
+cat:"Entertainment",
+title:"The Streaming Revolution: Who Is Winning the Battle for Viewers?",
+date:"December 16, 2026",
+time:"6 min read",
+img:"photo-1522869635100-9f4c5e86aa37",
+desc:"New media research reveals how streaming platforms and traditional broadcasters compete for audiences.",
+body:"The way people watch entertainment continues to change. Ofcom's 2026 research found that 26% of surveyed UK viewers chose Netflix first when looking for something to watch, compared with 25% choosing the BBC. The findings demonstrate the growing influence of streaming platforms while showing that traditional broadcasters remain important. These figures describe UK viewing habits and should not be treated as a global measurement.",
+sourceName:"Ofcom – Media Nations 2026",
+sourceUrl:"https://www.ofcom.org.uk/media-use-and-attitudes/media-habits-adults/nations-media-habits-revealed-in-annual-ofcom-report"
+},
+{
+cat:"Business",
+title:"Inside Terafab: Why the World Needs More Advanced Chips",
+date:"December 10, 2026",
+time:"6 min read",
+img:"photo-1518770660439-4636190af475",
+desc:"SpaceX and Tesla's planned semiconductor project reflects the growing demand for computing power.",
+body:"Advanced computer chips are becoming increasingly important for artificial intelligence, robotics and connected technologies. SpaceX has described Terafab as a planned semiconductor manufacturing project involving logic, memory and advanced packaging. The company says the project is intended to support future computing needs across its technology ecosystem. Large-scale chip manufacturing projects face significant challenges, including cost, engineering complexity and supply-chain demands.",
+sourceName:"SpaceX – Company Updates",
+sourceUrl:"https://www.spacex.com/updates/starship-sn9-flight-test"
+},
+{
+cat:"World",
+title:"The Future of Streaming: New Rules for Digital Entertainment",
+date:"December 16, 2026",
+time:"5 min read",
+img:"photo-1485846234645-a62644f84728",
+desc:"New UK regulations aim to strengthen audience protections and improve accessibility on major streaming platforms.",
+body:"Streaming services have become a major part of modern entertainment. In December 2026, UK regulator Ofcom announced new standards for major streaming services, including rules covering harmful content, fairness, privacy and accessibility. The requirements are scheduled to take effect in December 2027. The changes are designed to provide more consistent protections for audiences, including people who need subtitles, audio description or signing.",
+sourceName:"Ofcom – Streaming Standards",
+sourceUrl:"https://www.ofcom.org.uk/tv-radio-and-on-demand/public-service-broadcasting/ofcom-sets-new-standards-for-streaming-services"
+},
+{
+cat:"Technology",
+title:"Beyond Earth: How New Space Telescopes Could Change Astronomy",
+date:"December 22, 2026",
+time:"6 min read",
+img:"photo-1451187580459-43490279c0fa",
+desc:"NASA's 2026 achievements include the launch of a next-generation telescope designed to explore the universe.",
+body:"Space telescopes allow scientists to observe distant objects without many of the limitations faced by ground-based observatories. NASA's 2026 year-end report highlighted the launch of its next-generation Nancy Grace Roman Space Telescope and the release of its first images. The mission is designed to investigate major questions about the universe, including dark energy and the formation of galaxies. Its observations could provide astronomers with new ways to understand the cosmos.",
+sourceName:"NASA – Historic 2026",
+sourceUrl:"https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+}
 ];
+
 
 const params=new URLSearchParams(window.location.search);
 const id=Number(params.get("id"));
