@@ -1,0 +1,103 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Article | TRENDORA</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f5f0;color:#191919;font-family:Arial,sans-serif;line-height:1.8}
+header{background:#191919;color:white;padding:22px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:Georgia,serif;font-size:28px;letter-spacing:3px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:22px;font-size:14px}
+.article{max-width:850px;margin:55px auto;padding:0 24px}
+.back{color:#777;text-decoration:none;font-size:14px}
+.category{color:#9b7653;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:bold;margin-top:30px}
+h1{font-family:Georgia,serif;font-size:42px;line-height:1.2;margin:12px 0}
+.meta{color:#888;font-size:13px;margin-bottom:25px}
+.hero{width:100%;height:430px;object-fit:cover;border-radius:5px}
+.description{font-size:20px;color:#555;margin:28px 0}
+.content{font-size:17px;line-height:2;color:#333}
+.content p{margin-bottom:25px}
+.related{border-top:1px solid #ddd;margin-top:55px;padding-top:25px}
+footer{background:#191919;color:#bbb;text-align:center;padding:30px;font-size:13px;margin-top:60px}
+footer a{color:white;text-decoration:none;margin:0 10px}
+@media(max-width:600px){
+header{flex-direction:column;gap:15px}
+nav a{margin:0 8px}
+h1{font-size:32px}
+.hero{height:250px}
+.description{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">TRENDORA</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main class="article">
+<a class="back" href="index.html">← Back to Home</a>
+
+<div id="articleContent">
+<p>Loading article...</p>
+</div>
+
+<div class="related">
+<h2>Discover More Stories</h2>
+<p>Explore more ideas and inspiration on TRENDORA.</p>
+<a href="index.html">Explore Latest Stories →</a>
+</div>
+</main>
+
+<footer>
+<p>© 2026 TRENDORA. All rights reserved.</p>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+<a href="privacy.html">Privacy Policy</a>
+</footer>
+
+<script>
+const articles=[
+{cat:"Fashion",title:"The art of effortless everyday style",date:"December 18, 2026",time:"5 min read",img:"photo-1483985988355-763728e1935b",desc:"Personal style does not need to be complicated. Explore thoughtful outfit ideas, timeless details and simple ways to make your wardrobe feel like you.",body:"Great personal style often begins with knowing what feels comfortable and expressive. Build around versatile pieces, experiment with texture, and let small details bring an outfit together. The goal is not to follow every trend, but to choose the ideas that make sense for you."},
+{cat:"Beauty",title:"A softer approach to everyday beauty",date:"December 16, 2026",time:"4 min read",img:"photo-1522335789203-aabd1fc54bc9",desc:"A considered look at simple routines, useful essentials and the beauty of keeping things uncomplicated.",body:"An everyday beauty routine can be personal, practical and uncomplicated. Focus on products and habits that suit your preferences, take time to understand what works for you, and remember that trends are inspiration—not rules."},
+{cat:"Lifestyle",title:"Small rituals that make a day feel brighter",date:"December 14, 2026",time:"6 min read",img:"photo-1499209974431-9dddcece7f88",desc:"Discover little moments of calm and creativity that can bring more intention to an ordinary day.",body:"Meaningful routines do not have to be elaborate. A few quiet minutes with a book, a walk outdoors or time spent on a creative hobby can create a welcome pause. Try different rituals and keep the ones that make your day feel more considered."},
+{cat:"Travel",title:"The beauty of taking the scenic route",date:"December 12, 2026",time:"7 min read",img:"photo-1470770841072-f978cf4d019e",desc:"A celebration of slow travel, memorable landscapes and the discoveries that happen along the way.",body:"Travel can be about more than reaching a destination. Leaving space for a local café, a quiet viewpoint or an unexpected conversation can make a journey memorable. Research responsibly, respect local communities and give yourself time to explore."},
+{cat:"Technology",title:"How creative thinking meets new technology",date:"December 10, 2026",time:"5 min read",img:"photo-1519389950473-47ba0277781c",desc:"A beginner-friendly look at digital tools and the new possibilities they can open for creative work.",body:"Technology is most useful when it helps people turn ideas into something meaningful. Digital tools can support research, collaboration and experimentation, while human judgment remains essential for deciding what is useful, accurate and responsible."},
+{cat:"Culture",title:"Why stories bring people closer",date:"December 08, 2026",time:"4 min read",img:"photo-1516321318423-f06f85e504b3",desc:"From books to screens, explore how shared stories help us understand different perspectives.",body:"Stories help us imagine experiences beyond our own. They can preserve memories, introduce unfamiliar perspectives and create common ground. Making time for art, reading and thoughtful conversation keeps that exchange alive."},
+{cat:"Business",title:"Fresh ideas for a changing creative economy",date:"December 06, 2026",time:"6 min read",img:"photo-1497366754035-f200968a6e72",desc:"A look at adaptability, digital skills and the small experiments behind new creative ventures.",body:"Creative businesses often grow through curiosity and steady experimentation. Understanding an audience, learning useful digital skills and testing ideas on a manageable scale can help turn an early concept into a clearer direction."},
+{cat:"Lifestyle",title:"Create a home that feels like your own",date:"December 04, 2026",time:"5 min read",img:"photo-1616486338812-3dadae4b4ace",desc:"Thoughtful textures, personal objects and practical ideas for making a space feel welcoming.",body:"A welcoming home is shaped by the people who use it. Consider light, practical storage, comfortable textures and objects with personal meaning. Small, gradual changes can make a space feel more connected to everyday life."},
+{cat:"Travel",title:"A fresh perspective on coastal escapes",date:"December 02, 2026",time:"6 min read",img:"photo-1507525428034-b723cf961d3e",desc:"Coastal landscapes, local experiences and mindful ways to enjoy a seaside break.",body:"A coastal trip can be an invitation to slow down and notice the landscape. Support local businesses, follow local guidance around nature and wildlife, and leave beaches and public spaces as you found them."},
+{cat:"Fashion",title:"The details that give an outfit character",date:"November 29, 2026",time:"4 min read",img:"photo-1490481651871-ab68de25d43d",desc:"Accessories, layers and personal touches that make familiar pieces feel new again.",body:"Sometimes the smallest choices make the biggest difference to an outfit. Try layering, mixing textures or choosing one meaningful accessory. There is no single formula—personal expression is what makes the look distinctive."}
+];
+
+const params=new URLSearchParams(window.location.search);
+const id=Number(params.get("id"));
+const a=articles[id];
+const container=document.getElementById("articleContent");
+
+if(Number.isInteger(id)&&id>=0&&id<articles.length){
+document.title=a.title+" | TRENDORA";
+container.innerHTML=`
+<div class="category">${a.cat}</div>
+<h1>${a.title}</h1>
+<div class="meta">${a.date} · ${a.time}</div>
+<img class="hero" src="https://images.unsplash.com/${a.img}?auto=format&fit=crop&w=1200&q=85" alt="${a.title}">
+<p class="description">${a.desc}</p>
+<div class="content"><p>${a.body}</p><p>${a.body}</p></div>
+`;
+}else{
+container.innerHTML="<h1>Article not found</h1><p>Please return to the homepage and choose a story.</p>";
+}
+</script>
+
+</body>
+</html>
+```
